@@ -1,0 +1,25 @@
+{
+  "contents": [
+    {
+      "parts": [
+        {
+          "text": "Edit the provided photo (no masks). Output must be vertical 9:16 for Instagram Reels.\n\nKEEP (unchanged): All architecture (facade colors, brick pergola, windows/doors, balcony railings), existing hedges/shrubs and the pruned branches, and the background construction buildings (do not remove them).\n\nLIGHT & SKY: Convert to a sunny midday look with neutral-warm white balance. Clear light-blue sky. Sun from high left; add soft, realistic, direction-consistent shadows under pergola beams, balcony edges, and furniture.\n\nLAWN: Make the grass evenly dense and well-maintained without changing its boundaries.\n\nADD — SWIMMING POOL: Insert a photorealistic rectangular in-ground pool centered on the lawn, oriented parallel to the house facade, approx. 7m × 3.5m. White travertine coping (≈30 cm), subtle mosaics, clean turquoise water with gentle ripples. Shallow end on the left side.\n\nADD — LIFESTYLE: \n• Father at a covered gas BBQ placed near the left sliding door (left side of frame), facing the grill and body slightly turned toward the pool; only a thin, realistic smoke wisp (no flames).\n• Mother reclining on a teak sunlounger on the left lawn, reading a book; relaxed, natural posture; no towel. \n• Two kids playing in the shallow end of the new pool near the mother (left side); natural splashes; no brand logos; casual neutral clothing.\n• Under the pergola: a premium outdoor teak dining table with 4 teak chairs (light neutral cushions), aligned square with the facade lines; red-white gingham tablecloth; simple salad bowls and a bottle/jug of water with glasses.\n\nCAMERA/RENDERING: Natural wide lens (≈24–28mm). Compose so house + pool + family read clearly in a single vertical frame. People and near-architecture tack sharp; apply only a subtle depth-of-field so the distant construction is slightly soft but remains recognizable. Avoid exaggerated HDR or glow.\n\nNEGATIVE (do NOT do): Do not alter or add permanent architecture other than the pool. No cars/signage, no text overlays or watermarks, no extra people, no unrealistic lighting or reflections, no brand marks."
+        },
+        {
+          "inline_data": {
+            "mime_type": "image/jpeg",
+            "data": "$IMG_BASE64"
+          }
+        }
+      ]
+    }
+  ],
+  "generationConfig": {
+    "responseModalities": [
+      "Image"
+    ],
+    "imageConfig": {
+      "aspectRatio": "9:16"
+    }
+  }
+}
